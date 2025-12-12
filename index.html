@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Floating Background Elements -->
+    <div class="circles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h2 class="logo">MyPortfolio</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <h1 class="slide">Hello, I'm <span>Your Name</span></h1>
+        <p class="fade">Creative Web Developer & Designer</p>
+        <a href="#projects" class="btn pulse">Explore</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section-anim">
+        <h2>About Me</h2>
+        <p>
+            I create modern, responsive, and animated websites using the latest web technologies.
+            My passion is building visually appealing experiences.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section-anim">
+        <h2>My Skills</h2>
+
+        <div class="skill-grid">
+            <div class="skill-card pop">HTML</div>
+            <div class="skill-card pop">CSS</div>
+            <div class="skill-card pop">JavaScript</div>
+            <div class="skill-card pop">Bootstrap</div>
+            <div class="skill-card pop">React</div>
+            <div class="skill-card pop">Node.js</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section-anim">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card float">
+                <h3>Portfolio Website</h3>
+                <p>A personal animated portfolio.</p>
+            </div>
+
+            <div class="project-card float">
+                <h3>Todo App</h3>
+                <p>A simple and elegant todo application.</p>
+            </div>
+
+            <div class="project-card float">
+                <h3>Landing Page</h3>
+                <p>A fully responsive landing page.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section-anim">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button class="btn pulse">Send Message</button>
+        </form>
+    </section>
+
+</body>
+</html>
